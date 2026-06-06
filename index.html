@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eu amo você!</title>
+    <link rel="stylesheet" href="./Css/styles.css">
+    <link rel="icon" type="image/x-icon" href="./Img/icon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Loved+by+the+King&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script>
+
+function criarCoracao(){
+
+    const coracao = document.createElement("div");
+
+    coracao.classList.add("heart");
+
+    coracao.innerHTML = "❤️";
+
+    coracao.style.left = Math.random() * window.innerWidth + "px";
+
+    coracao.style.animationDuration =
+        (4 + Math.random() * 4) + "s";
+
+    coracao.style.fontSize =
+        (15 + Math.random() * 25) + "px";
+
+    document
+        .getElementById("hearts-container")
+        .appendChild(coracao);
+
+    setTimeout(() => {
+        coracao.remove();
+    }, 8000);
+}
+
+setInterval(criarCoracao, 300);
+
+</script>
+</head>
+<body>
+<div id="hearts-container"></div>
+    <nav>
+        <a href="index.html">Eu Amo Você</a><p class="assinatura">-</p>
+        <a href="fotos.html">Fotos Suas</a><p class="assinatura">-</p>
+        <a href="aniversario.html">Feliz Aniversário</a>
+    </nav>
+
+    <div class="container">
+        <h1> Eu Amo Você </h1>
+
+        <p class="texto">
+            Desde que você entrou na minha vida, tudo ficou mais bonito.
+            Seu sorriso ilumina meus dias, sua voz acalma meu coração e
+            sua presença transforma momentos simples em lembranças especiais.
+        </p>
+
+        <p class="texto">
+            Obrigado por compartilhar sua vida comigo, por cada conversa,
+            cada abraço e cada momento que construímos juntos.
+            Você é uma das melhores coisas que já aconteceram na minha vida.
+        </p>
+
+        <p class="texto destaque">
+            Eu te amo hoje, amanhã e em todos os dias que ainda virão. 
+        </p>
+    </div>
+    <footer>
+    <div class="footer-content">
+        <p class="assinatura"> Feito com muito amor para a pessoa mais especial da minha vida </p>
+
+        <p class="assinatura">
+            Desde o dia em que nos conhecemos, meus dias ficaram mais felizes.
+        </p>
+    </div>
+</footer>
+</body>
+</html>

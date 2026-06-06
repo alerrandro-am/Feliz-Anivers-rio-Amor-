@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotos Suas</title>
+    <link rel="stylesheet" href="./Css/styles.css">
+    <link rel="icon" type="image/x-icon" href="./Img/icon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Loved+by+the+King&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script>
+const fotos = document.querySelectorAll(".foto");
+const modal = document.getElementById("modal");
+const imgModal = document.getElementById("imgModal");
+const fechar = document.querySelector(".fechar");
+
+fotos.forEach(foto => {
+    foto.addEventListener("click", () => {
+        modal.style.display = "block";
+        imgModal.src = foto.src;
+    });
+});
+
+fechar.addEventListener("click", () => {
+    modal.style.display = "none";
+});
+
+modal.addEventListener("click", (e) => {
+    if(e.target === modal){
+        modal.style.display = "none";
+    }
+});
+</script>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Eu Amo Você</a><p class="assinatura">-</p>
+        <a href="fotos.html">Fotos Suas</a><p class="assinatura">-</p>
+        <a href="aniversario.html">Feliz Aniversário</a>
+    </nav>
+<div id="modal" class="modal">
+    <span class="fechar">&times;</span>
+    <img class="modal-conteudo" id="imgModal">
+</div>
+
+    <div class="container">
+        <h1> Fotos Suas </h1>
+
+        <p class="texto">
+            Aqui estão algumas das minhas fotos favoritas. Cada uma delas representa um momento especial, cheio de amor, alegria e memórias inesquecíveis.
+        </p>
+
+        <div class="gallery">
+            <img src="./Img/foto2.jpg" alt="Foto 1" class="foto">
+            <img src="./Img/foto3.jpg" alt="Foto 2" class="foto">
+            <img src="./Img/foto1.jpg" alt="Foto 3" class="foto">
+        </div>
+    </div>
+        <footer>
+    <div class="footer-content">
+        <p class="assinatura"> Cada uma dessas fotos foram tiradas em momentos diferentes e dias diferentes mas para mim elas são iguais, sabe o porque? Elas representam a mesma pessoa, que eu tanto amo: Você!
+        </p>
+    </div>
+</footer>
+</body>
+</html>
